@@ -1,7 +1,11 @@
 url: ""
 baseurl: ""
 title: "Edward R II"
-description: "Experienced Full-Stack Software Engineer | Tech Enthusiast | Social Advocate | Artist"
+description: "Experienced Full-Stack Software Engineer | Artist"
+
+
+include:
+   - .well-known
 
 defaults:
    - scope:
