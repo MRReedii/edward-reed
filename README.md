@@ -57,7 +57,7 @@ pushed your changes to your Git repository. Then, you can use the following Rake
 task to deploy:
 
 ```bash
-bundle exec rake jekyll:deploy
+bundle exec rake deploy
 ```
 
 This task will modify the URLs in the project, commit the changes with the
