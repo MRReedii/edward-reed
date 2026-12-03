@@ -53,7 +53,15 @@ browser by navigating to [http://localhost:4000](http://localhost:4000).
 ### Deploying Changes
 
 Before deploying any changes to the portfolio, ensure you have committed and
-pushed your changes to your Git repository. Then, you can use the following Rake
+pushed your changes to your Git repository.
+If this is your first deployment run the following to create an orphan deploy branch:
+
+```bash
+git checkout -b git-pages-build
+git checkout master
+```
+
+Then, you can use the following Rake
 task to deploy:
 
 ```bash
