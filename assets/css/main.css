@@ -1,13 +1,8 @@
-/*!
- * Start Bootstrap - Landing Page Bootstrap Theme (http://startbootstrap.com)
- * Code licensed under the Apache License v2.0.
- * For details, see http://www.apache.org/licenses/LICENSE-2.0.
- */
-
 body,
 html {
     width: 100%;
     height: 100%;
+    color: black;
 }
 
 body,
@@ -21,6 +16,7 @@ h6 {
     font-weight: 700;
 }
 
+a { color: #ff9527; }
 .end-of-q2 {
   display: none;
 }
@@ -292,6 +288,7 @@ p.copyright {
     50% { opacity:0; }
     100% { opacity:1; }
 }
+
 #ouibounce-modal {
   z-index: 3;
 }
@@ -306,11 +303,13 @@ p.copyright {
   background: #ffc800;
   border-color: #EAB800;
 }
+
 .btn-success.active, .btn-success.focus, .btn-success:active, .btn-success:focus, .btn-success:hover, .open>.dropdown-toggle.btn-success {
   color: #fff;
   background-color: #FFDA54;
   border-color: #FFFFFF;
 }
+
 @media(min-width:500px){
   li.pre a.btn.btn-default.btn-success {
     margin-top: 6px;
