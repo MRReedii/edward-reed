@@ -3,9 +3,7 @@ _site/
 .sass-cache/
 .jekyll-cache/
 .jekyll-metadata
-assets/js/node_modules/
 .DS_Store
 .bundle/
-vendor/
 *.swp
 .well-known
